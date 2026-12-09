@@ -24,12 +24,13 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/SzWoz/firstfall-game">🪐 Firstfall</a></h4>
-      <a href="https://github.com/SzWoz/firstfall-game"><img src="https://raw.githubusercontent.com/SzWoz/firstfall-game/main/docs/images/planet.jpg" alt="Firstfall" /></a>
+      <a href="https://github.com/SzWoz/firstfall-game"><img src="https://raw.githubusercontent.com/SzWoz/firstfall-game/main/docs/media/firstfall.webp" alt="Firstfall gameplay" /></a>
       <p>Browser turn-based 4X on procedurally generated spherical planets: city building, alien fauna and tactical WEGO battles.</p>
       <p><code>TypeScript</code> <code>React Three Fiber</code> <code>Fastify</code> <code>PostgreSQL</code></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/SzWoz/gacha">🎰 Signal Search</a></h4>
+      <a href="https://github.com/SzWoz/gacha"><img src="https://raw.githubusercontent.com/SzWoz/gacha/main/docs/media/signal-search.webp" alt="Signal Search gameplay" /></a>
       <p>Fan-made gacha simulator with pity and 50/50 mechanics, 3D pull reveals and a playable action arena (combos, waves, bosses, touch controls).</p>
       <p><code>TypeScript</code> <code>React</code> <code>Three.js</code> <code>Motion</code></p>
     </td>
