@@ -9,7 +9,6 @@
 - Full-stack developer with **~5 years** of commercial experience
 - Day to day: **React + TypeScript** on the front, **Ruby on Rails + PostgreSQL** on the back
 - Working in a team on a large web app for the **solar (photovoltaic) industry**: PV system design in the browser
-- After hours: browser games in **Three.js**, procedural generation and deterministic simulations
 - Currently a university student 🎓
 
 ### 🛠️ Tech stack
